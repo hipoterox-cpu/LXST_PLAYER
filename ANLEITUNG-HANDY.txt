@@ -1,0 +1,33 @@
+lxst player aufs Handy - OHNE Android Studio (als installierbare Web-App ueber GitHub Pages)
+
+Einmal einrichten (ca. 5 Minuten, alles im Browser):
+
+1) GitHub oeffnen -> dein Repository "LXST_PLAYER" (das du fuer die Updates schon hast).
+   Sichtbarkeit muss PUBLIC sein.
+
+2) Dateien hochladen
+   - "Add file" -> "Upload files".
+   - ALLE Dateien aus diesem Ordner (lxst-web) hineinziehen:
+       index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png
+   - Unten "Commit changes" klicken.
+
+3) Seite einschalten
+   - Im Repository: Settings -> Pages.
+   - Bei "Build and deployment" -> Source: "Deploy from a branch".
+   - Branch: main, Ordner: / (root) -> Save.
+   - Nach ca. 1 Minute steht oben die Adresse, bei dir wahrscheinlich:
+       https://hipoterox-cpu.github.io/LXST_PLAYER/
+
+4) Aufs Handy
+   - Die Adresse im Chrome (oder Samsung Internet) auf dem Handy oeffnen.
+   - Menue (drei Punkte) -> "App installieren" bzw. "Zum Startbildschirm hinzufuegen".
+   - Fertig: lxst player liegt wie eine normale App auf dem Startbildschirm.
+
+Spaeter aktualisieren: neue index.html im Repository hochladen (Upload files, "Replace") - das Handy holt sich
+die neue Version beim naechsten Start automatisch.
+
+Hinweise
+- Deine Daten (Playlists, Tamagotchis, Einstellungen) bleiben nur auf dem jeweiligen Geraet, nichts liegt auf GitHub.
+- Wie bei der APK gehen nur: YouTube-Links/-Playlists, lokale Dateien, Playlists, Tamagotchi-Imperium, Themes.
+  Nicht moeglich ohne die Windows-App: YouTube-Suche, Konto-Anmeldungen, Spotify-Fernsteuerung.
+- Die Musik stoppt, wenn der Bildschirm ausgeht.
